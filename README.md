@@ -1,56 +1,34 @@
 <!--
-  README de perfil — aluisiodev
-  Visual inspirado na apresentação "Apresentação - Aluísio Alves".
-  Cada imagem em ./assets é um SVG simples: abra o arquivo e edite o texto direto, sem script.
-  Projeto novo: copie um assets/projeto-*.svg, troque os textos, coloque um print em assets/prints e repita o bloco abaixo.
+  Profile README for aluisiodev
+  Each image in ./assets is a plain SVG: open the file and edit the text directly, no script needed.
+  New project: copy a project-*.svg card, change the text, add a screenshot gallery and repeat a block below.
 -->
 
-<p align="center">
-  <img src="./assets/header.svg" width="100%" alt="> whoami — Aluísio Alves, dev back-end · IA. Agentes de IA em produção, back-ends em C# / .NET e interfaces em TypeScript.">
-</p>
+<p align="center"><img src="./assets/header.svg" width="100%" alt="> whoami — Aluísio Alves, back-end dev · AI. AI agents in production, C# / .NET back-ends and TypeScript interfaces."></p>
 
-<img src="./assets/titulo-projetos.svg" width="100%" alt="// meu diferencial — Projetos e experiência">
+<img src="./assets/title-projects.svg" width="100%" alt="// what sets me apart — Projects & experience"><br>
+<img src="./assets/experience.svg" width="100%" alt="Mutant / Intervalor · back-end dev · conversational AI · 2025–2026. C# / .NET middleware connecting AI agents to collections voicebots and chatbots, for clients such as Itaú, Inter, Porto Bank, Vivo, TIM and Claro.">
 
-<p align="center">
-  <img src="./assets/experiencia.svg" width="100%" alt="Mutant / Intervalor · dev back-end · IA conversacional · 2025–2026. Middleware em C# / .NET que liga agentes de IA a voicebots e chatbots de cobrança, para clientes como Itaú, Inter, Porto Bank, Vivo, TIM e Claro.">
-</p>
+<a href="https://github.com/aluisiodev/nexo-assist"><img src="./assets/project-nexo-assist.svg" width="100%" alt="Nexo Assist — AI agent for an IT service desk: checks tickets, searches the help center, drafts tickets for the employee to confirm and calls an analyst when needed. Next.js, TypeScript, Mastra, Gemini and Groq."></a><br>
+<a href="https://github.com/aluisiodev/nexo-assist"><img src="./assets/nexo-assist.svg" width="100%" alt="Nexo Assist screenshots: analyst console with the transfer summary, the agent's decision log and the employee chat."></a>
 
-<br>
+<a href="https://github.com/aluisiodev/doce-e-afeto"><img src="./assets/project-doce-e-afeto.svg" width="100%" alt="Doce & Afeto — showcase site for a real bakery, with a cart that checks out on WhatsApp and an /admin panel. React, TypeScript, Vite, Tailwind and Cloudflare Workers."></a><br>
+<a href="https://github.com/aluisiodev/doce-e-afeto"><img src="./assets/doce-e-afeto.svg" width="100%" alt="Doce & Afeto screenshots: home page, menu and order modal."></a>
 
-<a href="https://github.com/aluisiodev/nexo-assist"><img src="./assets/projeto-nexo-assist.svg" width="100%" alt="Nexo Assist — agent de IA para service desk de TI: consulta chamados, busca na central de ajuda, prepara chamados para o funcionário confirmar e chama um analista quando precisa. Next.js, TypeScript, Mastra, Gemini e Groq."></a>
-<a href="https://github.com/aluisiodev/nexo-assist"><img src="./assets/prints/nexo-assist.jpg" width="100%" alt="Prints do Nexo Assist: console do analista com o resumo da transferência, o registro de decisão do agent e o chat do funcionário."></a>
+<a href="https://github.com/KaykyCrespo/cinto-inteligente-deteccao-quedas"><img src="./assets/project-smart-belt.svg" width="100%" alt="Smart Belt — capstone: wearable belt that detects falls in elderly people in real time with a Random Forest and alerts the family on Telegram. Python, scikit-learn, Streamlit, ESP32, BLE and MQTT."></a><br>
+<a href="https://github.com/KaykyCrespo/cinto-inteligente-deteccao-quedas"><img src="./assets/smart-belt.svg" width="100%" alt="Smart Belt screenshots: monitoring dashboard, fall alert on Telegram, hardware diagram and 3D-printed case."></a>
 
-<br>
+<img src="./assets/title-skills.svg" width="100%" alt="// ls ./skills — Technical skills"><br>
+<img src="./assets/stack.svg" width="100%" alt="AI & LLMs, Back-end (C# / .NET, Node.js, FastAPI), Front-end (TypeScript, React, Next.js), Machine Learning (Python, scikit-learn), Data & DevOps (MySQL, Redis, Docker, Kubernetes) and Languages (native Portuguese, English B2).">
 
-<a href="https://github.com/aluisiodev/doce-e-afeto"><img src="./assets/projeto-doce-e-afeto.svg" width="100%" alt="Doce & Afeto — site-vitrine de uma confeitaria real com carrinho que finaliza no WhatsApp e painel /admin. React, TypeScript, Vite, Tailwind e Cloudflare Workers."></a>
-<a href="https://github.com/aluisiodev/doce-e-afeto"><img src="./assets/prints/doce-e-afeto.jpg" width="100%" alt="Prints do Doce & Afeto: página inicial, cardápio e modal de encomenda."></a>
+<img src="./assets/title-hobby.svg" width="100%" alt="// hobbies.json — Hobby: game dev"><br>
+<a href="https://github.com/aluisiodev/First-Game-Project"><img src="./assets/project-ai-box.svg" width="100%" alt="A.I. Box — original first-person psychological suspense/horror game in development with Unity 6. A remote worker in a dark room and an AI locked inside an old, offline PC."></a><br>
+<a href="https://github.com/aluisiodev/First-Game-Project"><img src="./assets/ai-box.svg" width="100%" alt="A.I. Box screenshots: start menu with DEV mode, the AI mascot's terminal at night, the room by day and by night."></a>
 
-<br>
-
-<a href="https://github.com/KaykyCrespo/cinto-inteligente-deteccao-quedas"><img src="./assets/projeto-cinto.svg" width="100%" alt="Cinto Inteligente — TCC: cinto vestível que detecta quedas de idosos em tempo real com Random Forest e avisa a família pelo Telegram. Python, scikit-learn, Streamlit, ESP32, BLE e MQTT."></a>
-<a href="https://github.com/KaykyCrespo/cinto-inteligente-deteccao-quedas"><img src="./assets/prints/cinto-inteligente.jpg" width="100%" alt="Prints do Cinto Inteligente: painel de monitoramento, alerta de queda no Telegram, esquema do hardware e case impresso em 3D."></a>
-
-<br>
-
-<img src="./assets/titulo-stack.svg" width="100%" alt="// ls ./habilidades — Habilidades técnicas">
-
-<p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="IA & LLMs, Back-end (C# / .NET, Node.js, FastAPI), Front-end (TypeScript, React, Next.js), Machine Learning (Python, scikit-learn), Dados & DevOps (MySQL, Redis, Docker, Kubernetes) e Idiomas (português nativo, inglês B2).">
-</p>
-
-<img src="./assets/titulo-hobby.svg" width="100%" alt="// hobbies.json — Hobby: game-dev">
-
-<a href="https://github.com/aluisiodev/First-Game-Project"><img src="./assets/projeto-ai-box.svg" width="100%" alt="A.I. Box — jogo autoral de suspense e terror psicológico em primeira pessoa, em desenvolvimento com Unity 6. Um protagonista em home office num quarto escuro e uma IA presa dentro de um PC antigo, sem rede."></a>
-<a href="https://github.com/aluisiodev/First-Game-Project"><img src="./assets/prints/ai-box.jpg" width="100%" alt="Prints do A.I. Box: menu inicial com Modo Dev, o terminal do mascote de IA de madrugada, o quarto de dia e o quarto à noite."></a>
-
-<br>
-
-<p align="center">
-  <a href="https://linkedin.com/in/aluisio-alves"><img src="./assets/contato.svg" width="100%" alt="> exit 0 — Valeu! Bora trocar uma ideia? GitHub, portfólio e LinkedIn."></a>
-</p>
+<a href="https://linkedin.com/in/aluisio-alves"><img src="./assets/contact.svg" width="100%" alt="> exit 0 — Thanks! Let's talk? GitHub, portfolio and LinkedIn."></a>
 
 <p align="center">
   <code><a href="https://github.com/aluisiodev">github</a></code> ·
-  <code><a href="https://aluisiodev.github.io">portfólio</a></code> ·
+  <code><a href="https://aluisiodev.github.io">portfolio</a></code> ·
   <code><a href="https://linkedin.com/in/aluisio-alves">linkedin</a></code>
 </p>
