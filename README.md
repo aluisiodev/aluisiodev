@@ -7,7 +7,7 @@
 <p align="center"><img src="./assets/header.svg" width="100%" alt="> whoami — Aluísio Alves, back-end dev · AI. AI agents in production, C# / .NET back-ends and TypeScript interfaces."></p>
 
 <img src="./assets/title-projects.svg" width="100%" alt="// what sets me apart — Projects & experience"><br>
-<img src="./assets/experience.svg" width="100%" alt="Mutant / Intervalor · back-end dev · conversational AI · 2025–2026. C# / .NET middleware connecting AI agents to collections voicebots and chatbots, for clients such as Itaú, Inter, Porto Bank, Vivo, TIM and Claro.">
+<img src="./assets/experience.svg" width="100%" alt="Mutant / Intervalor · back-end dev · conversational AI · 2025–Present. C# / .NET middleware connecting AI agents to collections voicebots and chatbots, for clients such as Itaú, Inter, Porto Bank, Vivo, TIM and Claro.">
 
 <a href="https://github.com/aluisiodev/nexo-assist"><img src="./assets/project-nexo-assist.svg" width="100%" alt="Nexo Assist — AI agent for an IT service desk: checks tickets, searches the help center, drafts tickets for the employee to confirm and calls an analyst when needed. Next.js, TypeScript, Mastra, Gemini and Groq."></a><br>
 <a href="https://github.com/aluisiodev/nexo-assist"><img src="./assets/nexo-assist.svg" width="100%" alt="Nexo Assist screenshots: analyst console with the transfer summary, the agent's decision log and the employee chat."></a>
