@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="406" viewBox="0 0 1200 406" font-family="'Courier New', Courier, 'Liberation Mono', monospace">
+<!-- Made by scripts/languages.py: change it there, not here. -->
+<title>Most used languages</title>
+<style>.c0{fill:#161b22}.c0s{stroke:#161b22}.c1{fill:#161b22}.c1s{stroke:#161b22}.c2{fill:#30363d}.c2s{stroke:#30363d}.c3{fill:#2F7BFF}.c3s{stroke:#2F7BFF}.c4{fill:#5A9BFF}.c4s{stroke:#5A9BFF}.c5{fill:#8b949e}.c5s{stroke:#8b949e}.c6{fill:#d1d7e0}.c6s{stroke:#d1d7e0}.c7{fill:#ffffff}.c7s{stroke:#ffffff}@media (prefers-color-scheme: light){.c0{fill:#f6f8fa}.c0s{stroke:#f6f8fa}.c1{fill:#f6f8fa}.c1s{stroke:#f6f8fa}.c2{fill:#d0d7de}.c2s{stroke:#d0d7de}.c3{fill:#0969da}.c3s{stroke:#0969da}.c4{fill:#0969da}.c4s{stroke:#0969da}.c5{fill:#59636e}.c5s{stroke:#59636e}.c6{fill:#1f2328}.c6s{stroke:#1f2328}.c7{fill:#1f2328}.c7s{stroke:#1f2328}.orn{filter:invert(1)}}</style>
+<rect class="c0 c2s" x="0.5" y="0.5" width="1199" height="405" rx="6" /><path class="c2s" d="M1 30h1198" />
+<circle class="c3" cx="16" cy="15" r="4" /><circle class="c5" cx="30" cy="15" r="4" /><circle class="c5" cx="44" cy="15" r="4" />
+<text class="c5" x="60" y="20" font-size="12" >languages.json</text>
+<text class="c7" x="30" y="76" font-size="30" font-weight="bold">&gt; Most used languages</text>
+<text class="c4" x="30" y="106" font-size="15" >share of the code in my own repositories on this page · updated every week</text>
+<text class="c6" x="30" y="156" font-size="16" >TypeScript</text>
+<rect class="c2" x="190" y="144" width="860" height="14" rx="4" />
+<rect class="c3" x="190" y="144" width="476.7" height="14" rx="4.0" />
+<text class="c7" x="1170" y="156" font-size="16" font-weight="bold" text-anchor="end">55.4%</text>
+<text class="c6" x="30" y="192" font-size="16" >C#</text>
+<rect class="c2" x="190" y="180" width="860" height="14" rx="4" />
+<rect class="c3" x="190" y="180" width="326.0" height="14" rx="4.0" />
+<text class="c7" x="1170" y="192" font-size="16" font-weight="bold" text-anchor="end">37.9%</text>
+<text class="c6" x="30" y="228" font-size="16" >Python</text>
+<rect class="c2" x="190" y="216" width="860" height="14" rx="4" />
+<rect class="c3" x="190" y="216" width="33.3" height="14" rx="4.0" />
+<text class="c7" x="1170" y="228" font-size="16" font-weight="bold" text-anchor="end">3.9%</text>
+<text class="c6" x="30" y="264" font-size="16" >JavaScript</text>
+<rect class="c2" x="190" y="252" width="860" height="14" rx="4" />
+<rect class="c3" x="190" y="252" width="15.4" height="14" rx="4.0" />
+<text class="c7" x="1170" y="264" font-size="16" font-weight="bold" text-anchor="end">1.8%</text>
+<text class="c6" x="30" y="300" font-size="16" >HTML</text>
+<rect class="c2" x="190" y="288" width="860" height="14" rx="4" />
+<rect class="c3" x="190" y="288" width="3.2" height="14" rx="1.6" />
+<text class="c7" x="1170" y="300" font-size="16" font-weight="bold" text-anchor="end">0.4%</text>
+<text class="c6" x="30" y="336" font-size="16" >Other</text>
+<rect class="c2" x="190" y="324" width="860" height="14" rx="4" />
+<rect class="c5" x="190" y="324" width="5.4" height="14" rx="2.7" />
+<text class="c7" x="1170" y="336" font-size="16" font-weight="bold" text-anchor="end">0.6%</text>
+<text class="c5" x="30" y="378" font-size="14" >source: GitHub, bytes of code per language</text>
+</svg>
