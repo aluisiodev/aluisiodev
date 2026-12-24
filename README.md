@@ -24,7 +24,7 @@
 <a href="https://github.com/KaykyCrespo/cinto-inteligente-deteccao-quedas"><img src="./assets/smart-belt.svg" width="100%" alt="Smart Belt screenshots: monitoring dashboard, fall alert on Telegram, hardware diagram and 3D-printed case."></a>
 
 <img src="./assets/title-skills.svg" width="100%" alt="// ls ./stack — Tech stack"><br>
-<img src="./assets/stack.svg" width="100%" alt="AI &amp; LLMs (agents, OpenAI, Gemini, Groq, Mastra), Back-end (C# / .NET, Node.js, FastAPI, RabbitMQ), Front-end (TypeScript, React, Next.js), Machine Learning (Python, scikit-learn, NLP), Data (MySQL, PostgreSQL, SQLite, Redis), DevOps &amp; Cloud (Docker, Kubernetes, GitHub Actions, Cloudflare Workers), Testing (Vitest, Playwright), Game dev &amp; IoT (Unity, ESP32) and Languages (native Portuguese, English B2)."><br>
+<img src="./assets/stack.svg" width="100%" alt="AI &amp; LLMs (agents, OpenAI, Gemini, Groq, Mastra, Claude Code), Back-end (C# / .NET, Node.js, FastAPI, RabbitMQ), Front-end (TypeScript, React, Next.js), Machine Learning (Python, scikit-learn, NLP), Data (MySQL, PostgreSQL, SQLite, Redis), DevOps &amp; Cloud (Docker, Kubernetes, GitHub Actions, Cloudflare Workers), Testing (Vitest, Playwright), Game dev &amp; IoT (Unity, ESP32) and Languages (native Portuguese, English B2)."><br>
 <img src="./assets/languages.svg" width="100%" alt="Most used languages in my projects, by share of code: mostly TypeScript and C#, then Python and JavaScript. Updated every week.">
 
 <img src="./assets/title-hobby.svg" width="100%" alt="// hobbies.json — Hobby: game dev"><br>
