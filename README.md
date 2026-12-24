@@ -1,7 +1,7 @@
 <!--
   Profile README for aluisiodev
   Each image in ./assets is a plain SVG: open the file and edit the text directly, no script needed.
-  Exception: languages.svg is drawn by scripts/languages.py, every week, by the "Update languages" workflow.
+  Exception: languages.svg is drawn by scripts/languages.py, every hour, by the "Update languages" workflow.
   New project: copy a project-*.svg card, change the text, add a screenshot gallery and repeat a block below.
   Then add its repository to the list in scripts/languages.py.
 -->
@@ -25,7 +25,7 @@
 
 <img src="./assets/title-skills.svg" width="100%" alt="// ls ./stack — Tech stack"><br>
 <img src="./assets/stack.svg" width="100%" alt="AI &amp; LLMs (agents, OpenAI, Gemini, Groq, Mastra, Claude Code), Back-end (C# / .NET, Node.js, FastAPI, RabbitMQ), Front-end (TypeScript, React, Next.js), Machine Learning (Python, scikit-learn, NLP), Data (MySQL, PostgreSQL, SQLite, Redis), DevOps &amp; Cloud (Docker, Kubernetes, GitHub Actions, Cloudflare Workers), Testing (Vitest, Playwright), Game dev &amp; IoT (Unity, ESP32) and Languages (native Portuguese, English B2)."><br>
-<img src="./assets/languages.svg" width="100%" alt="Most used languages in my projects, by share of code: mostly TypeScript and C#, then Python and JavaScript. Updated every week.">
+<img src="./assets/languages.svg" width="100%" alt="Most used languages in my projects, by share of code: mostly TypeScript and C#, then Python and JavaScript. Updated every hour with data from GitHub.">
 
 <img src="./assets/title-hobby.svg" width="100%" alt="// hobbies.json — Hobby: game dev"><br>
 <a href="https://github.com/aluisiodev/First-Game-Project"><img src="./assets/project-ai-box.svg" width="100%" alt="A.I. Box — original first-person psychological suspense/horror game in development with Unity 6. A remote worker in a dark room and an AI locked inside an old, offline PC."></a><br>

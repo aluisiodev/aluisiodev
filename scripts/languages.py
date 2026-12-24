@@ -1,6 +1,6 @@
 """Draws assets/languages.svg: the languages used most in the repositories below.
 
-The numbers are bytes of code, as counted by GitHub. The "Update languages" workflow runs this every week.
+The numbers are bytes of code, as counted by GitHub. The "Update languages" workflow runs this every hour.
 New project: add the repository to PUBLIC. No dependencies: python scripts/languages.py
 """
 import json
@@ -49,11 +49,11 @@ def draw(totals):
         '<circle class="c3" cx="16" cy="15" r="4" /><circle class="c5" cx="30" cy="15" r="4" /><circle class="c5" cx="44" cy="15" r="4" />',
         text('c5', 60, 20, 12, 'languages.json'),
         text('c7', 30, 76, 30, '> Most used languages', 'font-weight="bold"'),
-        text('c4', 30, 106, 15, 'share of the code in my own repositories on this page · updated every week'),
+        text('c4', 30, 106, 15, 'share of the code in my own repositories on this page · updated every hour'),
     ]
     for i, (name, size) in enumerate(rows):
         y = top + step * i
-        share = 100 * size / everything
+        share = round(100 * size / everything, 1)  # rounded first, so the image only changes when a number does
         bar = max(3, width * share / 100)
         body += [
             text('c6', 30, y, 16, name),
