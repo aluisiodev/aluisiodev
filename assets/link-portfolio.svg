@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="104" viewBox="0 0 590 104" font-family="'Courier New', Courier, 'Liberation Mono', monospace">
+<!-- Edite os textos direto neste arquivo. O fundo é transparente e as cores se adaptam ao tema claro/escuro do GitHub. -->
+<title>portfolio</title>
+<style>.c0{fill:#161b22}.c0s{stroke:#161b22}.c1{fill:#161b22}.c1s{stroke:#161b22}.c2{fill:#30363d}.c2s{stroke:#30363d}.c3{fill:#2F7BFF}.c3s{stroke:#2F7BFF}.c4{fill:#5A9BFF}.c4s{stroke:#5A9BFF}.c5{fill:#8b949e}.c5s{stroke:#8b949e}.c6{fill:#d1d7e0}.c6s{stroke:#d1d7e0}.c7{fill:#ffffff}.c7s{stroke:#ffffff}@media (prefers-color-scheme: light){.c0{fill:#f6f8fa}.c0s{stroke:#f6f8fa}.c1{fill:#f6f8fa}.c1s{stroke:#f6f8fa}.c2{fill:#d0d7de}.c2s{stroke:#d0d7de}.c3{fill:#0969da}.c3s{stroke:#0969da}.c4{fill:#0969da}.c4s{stroke:#0969da}.c5{fill:#59636e}.c5s{stroke:#59636e}.c6{fill:#1f2328}.c6s{stroke:#1f2328}.c7{fill:#1f2328}.c7s{stroke:#1f2328}.orn{filter:invert(1)}}</style>
+<rect class="c0 c2s" x="0.5" y="0.5" width="589" height="103" rx="6"  /><path class="c2s" d="M1 30h588" /><circle class="c3" cx="16" cy="15" r="4" /><circle class="c5" cx="30" cy="15" r="4" /><circle class="c5" cx="44" cy="15" r="4" /><text class="c5" x="60" y="20" font-size="12"  font-weight="normal" >aluOS.exe</text>
+<!-- the aluOS logo, as in the portfolio's boot screen -->
+<clipPath id="orb"><polygon points="30,0 70,0 70,15 85,15 85,30 100,30 100,70 85,70 85,85 70,85 70,100 30,100 30,85 15,85 15,70 0,70 0,30 15,30 15,15 30,15" /></clipPath><g transform="translate(24 47) scale(0.4)" clip-path="url(#orb)" shape-rendering="crispEdges"><rect width="50" height="50" fill="#e0413a" /><rect x="50" width="50" height="50" fill="#2f9a23" /><rect y="50" width="50" height="50" fill="#2f6bff" /><rect x="50" y="50" width="50" height="50" fill="#f6b73c" /></g>
+<text class="c7" x="82" y="65" font-size="19"  font-weight="bold" >&gt; portfolio</text><text class="c4" x="82" y="84" font-size="13"  font-weight="normal" >aluisiodev.github.io</text><text class="c4" x="566" y="74" font-size="18"  font-weight="normal" text-anchor="end">↗</text>
+
+</svg>

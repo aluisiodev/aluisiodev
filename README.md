@@ -34,10 +34,9 @@
 <a href="https://github.com/aluisiodev/lume-playtest"><img src="./assets/project-lume.svg" width="100%" alt="Lume Playtest — web page to chat with Lume, the AI from A.I. Box. A small language model trained from scratch understands the message and Lume answers with hand-written lines. Python, scikit-learn and PostgreSQL."></a><br>
 <a href="https://lume-playtest-l8ik.onrender.com"><img src="./assets/lume.svg" width="100%" alt="Lume Playtest screenshots: Lume remembers the name of the player's cat, tells a joke and reacts to an insult. Click to talk to Lume."></a>
 
-<a href="https://linkedin.com/in/aluisio-alves"><img src="./assets/contact.svg" width="100%" alt="> exit 0 — Thanks! Let's talk? GitHub, portfolio and LinkedIn."></a>
+<img src="./assets/contact.svg" width="100%" alt="> exit 0 — Thanks! Let's talk?">
 
 <p align="center">
-  <code><a href="https://github.com/aluisiodev">github</a></code> ·
-  <code><a href="https://aluisiodev.github.io">portfolio</a></code> ·
-  <code><a href="https://linkedin.com/in/aluisio-alves">linkedin</a></code>
+  <a href="https://aluisiodev.github.io"><img src="./assets/link-portfolio.svg" width="49%" alt="Portfolio: aluisiodev.github.io"></a>
+  <a href="https://linkedin.com/in/aluisio-alves"><img src="./assets/link-linkedin.svg" width="49%" alt="LinkedIn: in/aluisio-alves"></a>
 </p>
